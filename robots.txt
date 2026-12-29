@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hillelweingarten.github.io/sitemap.xml
